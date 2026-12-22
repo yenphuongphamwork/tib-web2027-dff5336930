@@ -579,6 +579,7 @@ footer p{margin:0 0 6px}
 .openq{background:#FFF8E1;border:1px solid var(--yel);border-radius:12px;padding:14px 20px;margin-top:22px}
 .openq b.t{display:block;font:700 19px Dosis;color:var(--ink)}.openq ol{margin:6px 0 0;padding-left:22px}.openq li{margin:5px 0}
 .tbc{display:inline-block;font:700 10px Lato;font-style:normal;letter-spacing:.04em;background:var(--yel);color:var(--ink);border-radius:5px;padding:1px 6px;vertical-align:middle}
+.pr-cards.one{grid-template-columns:minmax(0,460px);justify-content:center}
 
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
