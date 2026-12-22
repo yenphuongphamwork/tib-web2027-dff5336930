@@ -510,6 +510,16 @@ footer p{margin:0 0 6px}
 .m-gen .rg span{display:block;font-size:11px;color:#aab4dc;margin-top:2px;line-height:1.35}
 @media (max-width:640px){.m-gen .rg{grid-template-columns:1fr 1fr;row-gap:14px}}
 
+.m-fhero{background:linear-gradient(180deg,#fff 0%,#F6F9FF 55%,#E0E8F9 100%);padding:28px 22px 24px;text-align:center}
+.m-fhero .k{font:700 11px Lato;color:var(--blue);letter-spacing:.1em;text-transform:uppercase}
+.m-fhero h5{font-size:30px;font-weight:800;margin:8px auto 14px;max-width:560px;line-height:1.15}.m-fhero h5 em{font-style:normal;color:var(--blue)}
+.m-fhero .cta{display:flex;justify-content:center;gap:8px;margin-bottom:20px}
+.m-fhero .hrow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.m-fhero .hp{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 8px 20px rgba(9,16,64,.12)}
+.m-fhero .hp img{width:100%;height:100%;object-fit:cover;display:block}
+.m-fhero .hp span{position:absolute;left:8px;bottom:8px;background:rgba(9,16,64,.75);color:#fff;font:700 10.5px Lato;padding:3px 8px;border-radius:99px}
+@media (max-width:640px){.m-fhero .hrow{grid-template-columns:1fr 1fr}}
+
 /* pricing mocks */
 .m-pr{padding:28px 30px 30px;background:#fff;color:var(--p)}
 .m-pr.dark{background:var(--ink);color:#CCCFE6}
