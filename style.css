@@ -536,6 +536,9 @@ footer p{margin:0 0 6px}
 .m-fhero .th img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:640px){.m-fhero .tv{grid-template-columns:1fr}.m-fhero .th{grid-template-columns:repeat(3,1fr)}}
 
+.m-fhero .agl{display:flex;justify-content:center;align-items:center;gap:6px;font-size:12.5px;color:#6b7090;margin-top:-6px;padding-bottom:6px}
+.m-fhero .agl .pill{background:#fff;border:1px solid var(--mb);color:var(--ink);font-size:11px;padding:3px 9px}
+
 /* pricing mocks */
 .m-pr{padding:28px 30px 30px;background:#fff;color:var(--p)}
 .m-pr.dark{background:var(--ink);color:#CCCFE6}
@@ -686,6 +689,33 @@ footer p{margin:0 0 6px}
 .zap-cards p{font-size:13px;line-height:1.5;margin:0}
 @media(max-width:900px){.zap-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.zap-top{grid-template-columns:1fr;gap:22px}.m-pr.zap{padding:24px 18px}.zap-cards{grid-template-columns:1fr}}
+.pr-calchead{text-align:center;margin:34px 0 4px}
+.pr-calchead h6{font:800 26px/1.2 Dosis;color:var(--ink);margin:0}
+.pr-calchead p{font-size:14px;margin:6px 0 0}
+/* Zapier-style usage section */
+.zap2{background:#F6F9FF;padding:56px 56px 52px;font-family:Lato;color:var(--p)}
+.z-top{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.z-txt h5{font:800 40px/1.12 Dosis;color:var(--ink);margin:0;letter-spacing:-.01em}
+.z-txt p{font-size:16px;line-height:1.65;margin:18px 0 24px;max-width:430px}
+.z-link{font:700 15px Lato;color:var(--ink)}.z-link i{font-style:normal;margin-left:6px;color:var(--blue)}
+.z-vis{position:relative;padding:18px}
+.z-vis:before{content:"";position:absolute;inset:0 0 0 30px;background:linear-gradient(135deg,#DCE6FF,#FFF3D1);border-radius:22px}
+.z-order{position:relative;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 18px 40px rgba(9,16,64,.12)}
+.z-oh{font:700 13px Lato;color:#8a90b0;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.z-line{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #eef1f8}
+.z-line img,.z-box{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}
+.z-box{background:repeating-linear-gradient(45deg,#eef0f5 0 6px,#f6f7fa 6px 12px)}
+.z-line b{display:block;font:700 15px Lato;color:var(--ink)}
+.z-line span{font-size:12.5px;color:#8a90b0}
+.z-line em{font:700 12px Lato;font-style:normal;color:var(--blue);background:#EAF0FF;border-radius:99px;padding:5px 11px;white-space:nowrap}
+.z-line.off b{color:#9aa0bb}.z-line.off em{color:#8a90b0;background:#f2f3f7}
+.z-tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #eef1f8;padding-top:14px;font:700 14px Lato;color:var(--ink)}
+.z-tot b{font:800 22px Dosis;color:var(--blue)}
+.z-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:48px}
+.z-cards div{background:#fff;border-radius:14px;padding:26px 28px}
+.z-cards h6{font:700 19px/1.25 Dosis;color:var(--ink);margin:0 0 8px}
+.z-cards p{font-size:14.5px;line-height:1.6;margin:0}
+@media(max-width:800px){.zap2{padding:32px 20px}.z-top{grid-template-columns:1fr;gap:28px}.z-txt h5{font-size:30px}.z-cards{grid-template-columns:1fr;margin-top:28px}.z-vis{padding:12px}.z-vis:before{inset:0 0 0 16px}}
 
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
