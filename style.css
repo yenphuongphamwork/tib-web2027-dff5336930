@@ -474,6 +474,33 @@ footer p{margin:0 0 6px}
 .sform .atc{margin-top:6px;background:var(--blue);color:#fff;border-radius:6px;text-align:center;padding:7px;font-weight:700}
 @media (max-width:640px){.m-gen .gflow{grid-template-columns:1fr}.srow,.spage{grid-template-columns:1fr}}
 
+/* shopping experience like Gorgias bento */
+.m-shop2{background:#F6F9FF;padding:26px 22px}
+.m-shop2 h5{font-size:26px;font-weight:700;line-height:1.2;max-width:640px;margin-bottom:16px}
+.m-shop2 h5 span{color:#9aa1bf}
+.sb{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.sb .c{background:#fff;border:1px solid var(--mb);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:150px}
+.sb .c>b{font:600 17px Dosis;color:var(--ink)}
+.sb .big{grid-column:span 3}
+.ui-lp{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+.ui-lp .im{position:relative;border-radius:10px;overflow:hidden}.ui-lp .im img{width:100%;display:block}
+.ui-lp .im span{position:absolute;left:50%;bottom:10%;transform:translateX(-50%);font:700 20px "Dancing Script";color:#5a3a22;background:rgba(255,255,255,.65);padding:0 10px;border-radius:6px}
+.ui-lp .fm{display:flex;flex-direction:column;gap:5px;font-size:11px}
+.ui-lp label,.ui-cl label{font-weight:700;color:var(--ink);font-size:11px}
+.ui-lp .in,.ui-cl .in{border:1px solid var(--mb);border-radius:6px;padding:6px 8px;color:var(--ink);font-size:11px}
+.ui-lp .in i{display:inline-block;width:1px;height:12px;background:var(--blue);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+.ui-lp .up{display:flex;align-items:center;gap:6px;border:1px dashed var(--mb);border-radius:6px;padding:4px;font-size:11px}.ui-lp .up img{width:26px;height:26px;object-fit:cover;border-radius:4px}
+.ui-lp .atc{background:var(--blue);color:#fff;border-radius:6px;text-align:center;padding:7px;font-weight:700;font-size:11px}
+.sb .quote{justify-content:center;background:var(--ink);border-color:var(--ink)}
+.sb .quote .st{color:#f2b100;font-size:12px}.sb .quote p{margin:0;color:#fff;font:600 15px/1.35 Dosis}.sb .quote em{font-style:normal;color:#9aa8d6;font-size:11px}
+.ui-cl{display:flex;flex-direction:column;gap:5px}.ui-cl .rd{display:flex;gap:5px}.ui-cl .rd span{border:1px solid var(--mb);border-radius:6px;padding:3px 9px;font-size:11px}.ui-cl .rd .on{border-color:var(--blue);color:var(--blue);font-weight:700}.ui-cl .in.new{border-color:var(--blue);background:#f3f7ff;animation:pop2 3s infinite}
+@keyframes pop2{0%,30%{opacity:0;transform:translateY(-4px)}40%,100%{opacity:1;transform:none}}
+.ui-ml{display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start}.ui-ml span{border:1px solid var(--mb);border-radius:99px;padding:3px 9px;font:700 11px Lato;color:#8a90b0}.ui-ml span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ui-ml .t{width:100%;margin-top:6px;background:var(--blue);color:#fff;border-radius:6px;text-align:center;padding:7px;font:700 11px Lato}
+.ui-ph{display:grid;place-items:center}.ui-ph .ph{width:70px;border:3px solid var(--ink);border-radius:12px;padding:4px;background:#fff;display:flex;flex-direction:column;gap:3px}.ui-ph img{width:100%;border-radius:6px;display:block}.ui-ph i{height:6px;background:var(--mb);border-radius:3px}.ui-ph u{height:9px;background:var(--blue);border-radius:3px;text-decoration:none}
+.ui-th{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.ui-th span{width:34px;height:44px;border-radius:6px;border:1px solid #333;box-shadow:inset 0 -12px 0 rgba(19,80,222,.85)}.ui-th em{width:100%;font-style:normal;font-size:11px}
+@media (max-width:640px){.sb{grid-template-columns:1fr 1fr}.sb .big{grid-column:1/-1}.ui-lp{grid-template-columns:1fr}}
+
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
 .doc h1{font-size:36px;font-weight:800}.doc .url{color:#8a90b0;font-size:14px;margin:4px 0 14px}
