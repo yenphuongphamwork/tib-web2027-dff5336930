@@ -443,6 +443,37 @@ footer p{margin:0 0 6px}
 .m-gen .gp{font-size:12px}.m-gen .gp u{color:#fff;text-decoration:none;font-weight:700}
 @media (max-width:640px){.m-gen .gg{grid-template-columns:1fr 1fr}}
 
+.m-gen .gflow{display:grid;grid-template-columns:1fr 40px 3fr;align-items:center;gap:10px;text-align:left}
+.m-gen .go .gi{border:3px solid #fff}
+.m-gen .garr{color:var(--yel);font:800 30px Dosis;text-align:center}
+.m-gen .gg3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.m-gen .go .gl{text-align:left}
+/* shopping experience */
+.m-shop{background:#fff;padding:26px 22px}
+.m-shop h5{font-size:26px;font-weight:800;margin-bottom:16px}
+.srow{display:grid;grid-template-columns:1fr 2fr;gap:16px;align-items:start}
+.slist .si{border-left:3px solid var(--mb);padding:9px 12px;color:#8a90b0}
+.slist .si b{font:700 15px Dosis;color:#8a90b0}
+.slist .si.on{border-color:var(--blue);background:var(--lb)}.slist .si.on b{color:var(--ink)}
+.slist .si p{margin:4px 0 0;font-size:12px;color:var(--p)}
+.sstage{background:linear-gradient(135deg,#E0E8F9,#c9d6ff);border-radius:16px;padding:14px}
+.stop{display:flex;gap:6px;margin-bottom:10px;font:700 11px Lato}
+.stop span{background:#fff;border-radius:99px;padding:4px 10px;color:#8a90b0}.stop span.on{background:var(--ink);color:#fff}.stop .lang{margin-left:auto;color:var(--ink)}
+.spage{background:#fff;border-radius:12px;padding:12px;display:grid;grid-template-columns:1.1fr 1fr;gap:14px;box-shadow:0 10px 30px rgba(9,16,64,.12)}
+.simg{position:relative;border-radius:8px;overflow:hidden}.simg img{width:100%;display:block}
+.simg .nm{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);font:700 22px "Dancing Script";color:#5a3a22;background:rgba(255,255,255,.6);padding:0 10px;border-radius:6px}
+.sform{display:flex;flex-direction:column;gap:5px;font-size:11px;color:var(--p)}
+.sform b{font:700 15px Dosis;color:var(--ink)}.sform .pr{font-weight:700;color:var(--ink);margin-bottom:4px}
+.sform label{font-weight:700;color:var(--ink);margin-top:3px}
+.sform .up{display:flex;align-items:center;gap:6px;border:1px dashed var(--mb);border-radius:6px;padding:4px}.sform .up img{width:28px;height:28px;object-fit:cover;border-radius:4px}
+.sform .in{border:1px solid var(--mb);border-radius:6px;padding:6px 8px;color:var(--ink);position:relative}
+.sform .in i{display:inline-block;width:1px;height:12px;background:var(--blue);vertical-align:-2px;margin-left:1px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.sform .rd{display:flex;gap:6px}.sform .rd span{border:1px solid var(--mb);border-radius:6px;padding:4px 10px}.sform .rd span.on{border-color:var(--blue);color:var(--blue);font-weight:700}
+.sform .in.new{border-color:var(--blue);background:#f3f7ff}
+.sform .atc{margin-top:6px;background:var(--blue);color:#fff;border-radius:6px;text-align:center;padding:7px;font-weight:700}
+@media (max-width:640px){.m-gen .gflow{grid-template-columns:1fr}.srow,.spage{grid-template-columns:1fr}}
+
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
 .doc h1{font-size:36px;font-weight:800}.doc .url{color:#8a90b0;font-size:14px;margin:4px 0 14px}
