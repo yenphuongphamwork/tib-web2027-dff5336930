@@ -611,6 +611,12 @@ footer p{margin:0 0 6px}
 .smap b{display:block;font:700 17px Dosis;color:var(--ink);margin-bottom:4px}
 .smap ul{margin:4px 0 0;padding-left:18px}.smap li{margin:2px 0}
 @media(max-width:700px){.where{grid-template-columns:1fr}.where .arr{transform:rotate(90deg)}.smap{grid-template-columns:1fr 1fr}}
+.pr-other{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.pr-other>div{border:1px solid var(--mb);border-radius:12px;padding:14px 16px;background:#fff}
+.pr-other .pr-price em{font:400 13px Lato;color:var(--p);font-style:normal}
+.pr-other ul{margin:0 0 10px;padding-left:18px;font-size:13.5px}
+.pr-link{font:700 13.5px Lato;color:var(--blue)}
+@media(max-width:700px){.pr-other{grid-template-columns:1fr}}
 
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
