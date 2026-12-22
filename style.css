@@ -716,6 +716,7 @@ footer p{margin:0 0 6px}
 .z-cards h6{font:700 19px/1.25 Dosis;color:var(--ink);margin:0 0 8px}
 .z-cards p{font-size:14.5px;line-height:1.6;margin:0}
 @media(max-width:800px){.zap2{padding:32px 20px}.z-top{grid-template-columns:1fr;gap:28px}.z-txt h5{font-size:30px}.z-cards{grid-template-columns:1fr;margin-top:28px}.z-vis{padding:12px}.z-vis:before{inset:0 0 0 16px}}
+@media(max-width:560px){.z-line{grid-template-columns:44px 1fr;row-gap:6px}.z-line img,.z-line .z-box{width:44px;height:44px;grid-row:span 2}.z-line em{justify-self:start}.z-order{padding:14px 14px}}
 
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
