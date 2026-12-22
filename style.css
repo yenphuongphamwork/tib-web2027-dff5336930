@@ -416,6 +416,19 @@ footer p{margin:0 0 6px}
 .ag-chat .fu .ic{width:14px;height:14px}
 @media (max-width:640px){.ag-row{grid-template-columns:1fr}.ag-vars{grid-template-columns:1fr 1fr}}
 
+/* options like HeyGen */
+.m-opt2{background:#E9F0FF;padding:26px 22px}
+.m-opt2 .oh{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:16px}
+.m-opt2 h5{font-size:26px;font-weight:800}
+.m-opt2 .oh p{margin:4px 0 0;font-size:12.5px;max-width:420px}
+.m-opt2 .ob{background:#fff;border-radius:18px;padding:18px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px 14px}
+.m-opt2 .ht b{display:block;font:700 14px Dosis;color:var(--ink);margin-top:8px}
+.m-opt2 .ht p{margin:2px 0 4px;font-size:11px;line-height:1.4}
+.m-opt2 .ht span{font:700 11px Lato;color:var(--blue)}
+.m-opt2 .hi{aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:var(--lb)}
+.m-opt2 .hi img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:640px){.m-opt2 .ob{grid-template-columns:1fr 1fr}.m-opt2 .oh{flex-direction:column;align-items:flex-start}}
+
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
 .doc h1{font-size:36px;font-weight:800}.doc .url{color:#8a90b0;font-size:14px;margin:4px 0 14px}
