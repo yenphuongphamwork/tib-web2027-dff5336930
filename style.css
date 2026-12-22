@@ -617,6 +617,19 @@ footer p{margin:0 0 6px}
 .pr-other ul{margin:0 0 10px;padding-left:18px;font-size:13.5px}
 .pr-link{font:700 13.5px Lato;color:var(--blue)}
 @media(max-width:700px){.pr-other{grid-template-columns:1fr}}
+.pr-states{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.pr-state{background:var(--lb);border:1px dashed #cfd6ea;border-radius:14px;padding:10px}
+.pr-state .pr-card{background:#fff;margin-top:10px;padding:14px 14px}
+.pr-state .pr-card ul{font-size:12.5px}
+.pr-tabs.sm{margin:0 auto;padding:3px}.pr-tabs.sm span{padding:4px 9px;font-size:11.5px}
+@media(max-width:700px){.pr-states{grid-template-columns:1fr}}
+@media(max-width:960px){.pr-states{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}}
+.pr-tabwrap input{position:absolute;opacity:0;pointer-events:none;font:inherit}
+.pr-tabwrap .pr-tabs label{padding:6px 14px;border-radius:99px;font:700 13px Lato;color:var(--p);cursor:pointer}
+#prt1:checked~.pr-tabs label[for=prt1],#prt2:checked~.pr-tabs label[for=prt2],#prt3:checked~.pr-tabs label[for=prt3]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(9,16,64,.12)}
+.pr-panels{max-width:440px;margin:16px auto 0}
+.pr-panels .pp{display:none}
+#prt1:checked~.pr-panels .pp1,#prt2:checked~.pr-panels .pp2,#prt3:checked~.pr-panels .pp3{display:block}
 
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
