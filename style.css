@@ -539,6 +539,11 @@ footer p{margin:0 0 6px}
 .m-fhero .agl{display:flex;justify-content:center;align-items:center;gap:6px;font-size:12.5px;color:#6b7090;margin-top:-6px;padding-bottom:6px}
 .m-fhero .agl .pill{background:#fff;border:1px solid var(--mb);color:var(--ink);font-size:11px;padding:3px 9px}
 
+.m-fhero .agl .ics{display:inline-flex;margin-right:4px}
+.m-fhero .agl .ics i{width:24px;height:24px;border-radius:50%;background:#fff;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--mb);display:grid;place-items:center;margin-left:-6px;overflow:hidden}
+.m-fhero .agl .ics i:first-child{margin-left:0}
+.m-fhero .agl .ics img{width:15px;height:15px;object-fit:contain}
+
 /* pricing mocks */
 .m-pr{padding:28px 30px 30px;background:#fff;color:var(--p)}
 .m-pr.dark{background:var(--ink);color:#CCCFE6}
