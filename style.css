@@ -383,6 +383,12 @@ footer p{margin:0 0 6px}
 .top.slim .howto{margin:16px 0 0}
 @media (max-width:640px){.top.slim h1{font-size:30px}}
 
+.bento .cell.full{grid-column:1/-1;min-height:0}
+.ui.chipsui{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.ui.chipsui span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:4px 9px;color:#fff;font-size:11px}
+.ui.orders div{grid-template-columns:.6fr 1.4fr .8fr 1.4fr}
+@media (max-width:640px){.bento .cell.full{grid-column:auto}}
+
 /* v5-style layout */
 .doc{max-width:1000px;margin:0 auto;padding:28px 24px 60px}
 .doc h1{font-size:36px;font-weight:800}.doc .url{color:#8a90b0;font-size:14px;margin:4px 0 14px}
